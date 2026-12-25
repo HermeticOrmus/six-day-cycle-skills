@@ -1,0 +1,15 @@
+{
+  "name": "six-day-cycle-skills",
+  "description": "The Six-Day Development Cycle skill for Claude Code.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "six-day-cycle",
+      "source": "./",
+      "description": "Six-Day Development Cycle: six days of work, then mandatory rest."
+    }
+  ]
+}
