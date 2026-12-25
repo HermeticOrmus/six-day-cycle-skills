@@ -1,0 +1,11 @@
+{
+  "name": "six-day-cycle",
+  "description": "Six-Day Development Cycle as a Claude Code skill: Day 1 Ideate, Day 2 Design, Days 3-4 Build, Day 5 Test and Polish, Day 6 Launch, then mandatory Rest.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/six-day-cycle-skills",
+  "repository": "https://github.com/HermeticOrmus/six-day-cycle-skills",
+  "license": "MIT"
+}

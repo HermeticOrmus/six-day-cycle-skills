@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` for sustainable shipping cadence. Six days of work mapped to Hermetic principles, mandatory rest, no 7-day weeks. Burnout-aware development rhythm.**
 
+Install it with one line: see [Install](#install).
+
 ## Why
 
 The standard tech-industry advice — ship faster, optimize the funnel, sprint to launch — produces shippers who burn out at 18-month intervals and codebases that calcify because polish always loses to the next feature.
@@ -42,11 +44,46 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Worked example: [`EXAMPLES.md`](EXAMPLES
 
 ## Install
 
+One line, as a Claude Code plugin (Claude Code 2.1.292 or later). It adds this repo as a marketplace and installs the skill `six-day-cycle:six-day-cycle`:
+
+```bash
+claude plugin install six-day-cycle --marketplace HermeticOrmus/six-day-cycle-skills
+```
+
+The same in two steps, for an older Claude Code:
+
+```bash
+claude plugin marketplace add HermeticOrmus/six-day-cycle-skills
+claude plugin install six-day-cycle@six-day-cycle-skills
+```
+
+Check what was installed:
+
+```bash
+claude plugin details six-day-cycle
+```
+
+One line, with the [skills CLI](https://skills.sh/docs) of the open agent skills ecosystem. Run it in your project; it puts the skill in `.agents/skills/` and links it for Claude Code:
+
+```bash
+npx skills add HermeticOrmus/six-day-cycle-skills
+```
+
+Manual fallback. Take the single `CLAUDE.md`:
+
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/six-day-cycle-skills/main/CLAUDE.md
 ```
 
-Or as a [Claude Code skill](skills/six-day-cycle/), or as a [Cursor rule](.cursor/rules/six-day-cycle.mdc).
+Or copy the skill folder by hand:
+
+```bash
+git clone https://github.com/HermeticOrmus/six-day-cycle-skills
+mkdir -p ~/.claude/skills
+cp -r six-day-cycle-skills/skills/six-day-cycle ~/.claude/skills/
+```
+
+Or use the [Cursor rule](.cursor/rules/six-day-cycle.mdc).
 
 ## Scaling the cycle
 
